@@ -1,0 +1,25 @@
+.details-container {
+  padding: 30px;
+}
+
+.details-image {
+  width: 300px;
+  border-radius: 10px;
+}.details-container {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+}
+
+.details-poster {
+  width: 300px;
+  border-radius: 12px;
+}
+
+.details-info {
+  max-width: 600px;
+}
+
+.details-info h1 {
+  margin-bottom: 15px;
+}
